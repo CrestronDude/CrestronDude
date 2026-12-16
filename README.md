@@ -1,20 +1,126 @@
 <a href="https://crestrondude.github.io/portfolio/">
   <picture>
-    <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CrestronDude/portfolio/main/assets/hero/hero-narrow-dark.webp">
-    <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/CrestronDude/portfolio/main/assets/hero/hero-narrow-light.webp">
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CrestronDude/portfolio/main/assets/hero/hero-dark.webp">
-    <img src="https://raw.githubusercontent.com/CrestronDude/portfolio/main/assets/hero/hero-light.webp" width="1280" alt="One block labelled CrestronDude with cables running to real screens: a meeting room board, a TV sign, a TV player, a phone alarm app, a smart home panel and a finished quote.">
+    <source media="(prefers-reduced-motion: reduce) and (max-width: 640px)" srcset="assets/title-narrow.webp">
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/title.webp">
+    <source media="(max-width: 640px)" type="image/avif" srcset="assets/walk-narrow.avif">
+    <source type="image/avif" srcset="assets/walk.avif">
+    <source media="(max-width: 640px)" srcset="assets/title-narrow.webp">
+    <img src="assets/title.webp" width="1440" alt="Software for every screen. A walk through a dark hall of lit screens, each showing a product I built, with cables of light running to it.">
   </picture>
 </a>
 
-# Software for every screen
+# I'm CrestronDude
 
-I build whole products: the cloud behind them, the apps on the TV, phone, car and desktop, and the AI that does the work in between. I started out programming Crestron rooms.
+I started out programming Crestron rooms. Now I build whole products: the cloud behind them, the apps on the TV, phone, car and desktop, and the AI that does the work in between. The ones in the hall above are real, and you can walk up to each of them.
 
-**[See the work](https://crestrondude.github.io/portfolio/)**, with real screens and technical breakdowns, or read the same pages [on GitHub](https://github.com/CrestronDude/portfolio).
+<p>
+  <a href="https://crestrondude.github.io/portfolio/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-walk-dark.svg"><img src="assets/button-walk-light.svg" height="46" alt="Walk the hall"></picture></a>
+  <a href="https://crestrondude.github.io/portfolio/start/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-start-dark.svg"><img src="assets/button-start-light.svg" height="46" alt="Start a project"></picture></a>
+  <a href="https://crestrondude.github.io/portfolio/lab/#ask"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-ask-dark.svg"><img src="assets/button-ask-light.svg" height="46" alt="Ask it a question"></picture></a>
+  <a href="https://crestrondude.github.io/portfolio/cv/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-cv-dark.svg"><img src="assets/button-cv-light.svg" height="46" alt="One-page CV"></picture></a>
+</p>
 
-- **Live:** [DealerSign](https://crestrondude.github.io/portfolio/work/dealersign/), [PREMIUM NOVA PLAYER](https://crestrondude.github.io/portfolio/work/premium-nova-player/), [AI Digital Humans](https://crestrondude.github.io/portfolio/work/ai-digital-humans/), [Cahoni](https://crestrondude.github.io/portfolio/work/cahoni/) and [Rejection Rescue](https://crestrondude.github.io/portfolio/work/more/#rejection-rescue)
-- **In production at a client:** [Atlas](https://crestrondude.github.io/portfolio/work/atlas/), which looks after meeting rooms
-- **In the workshop:** [a home alarm on the car screen](https://crestrondude.github.io/portfolio/work/in-car-home-alarm/), [Smart Home Hub](https://crestrondude.github.io/portfolio/work/smart-home-hub/) and [a live media server](https://crestrondude.github.io/portfolio/work/live-media-server/)
+## Break something
 
-**Need something like this built?** I take on full-stack, AI and AV projects. Write to [admin@intelligentai.services](mailto:admin@intelligentai.services) or [send a brief](https://intelligentai.services/contact). Here is [everything I can build, and what with](https://crestrondude.github.io/portfolio/capabilities/).
+Anyone can show software that works. Here you can break mine and watch it recover.
+
+| Try this | What you'll see |
+|---|---|
+| [Unplug a camera](https://crestrondude.github.io/portfolio/#break-atlas) | The meeting room board catches it within 20 seconds |
+| [Crash a sign](https://crestrondude.github.io/portfolio/#break-dealersign) | It comes back by itself after 10 seconds |
+| [Cut a live stream](https://crestrondude.github.io/portfolio/#break-premium-nova-player) | The TV player holds the last frame and reconnects in 680 milliseconds |
+| [Ask an AI worker for a refund](https://crestrondude.github.io/portfolio/#break-ai-digital-humans) | It stops and waits for you to decide |
+
+## Work
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://crestrondude.github.io/portfolio/work/atlas/"><img src="assets/cards/atlas.webp" alt="The Atlas operations board on a screen in the hall"></a>
+      <h3><a href="https://crestrondude.github.io/portfolio/work/atlas/">Atlas</a></h3>
+      Meeting rooms watched, repaired and ready before the call. In production at a global food company.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://crestrondude.github.io/portfolio/work/dealersign/"><img src="assets/cards/dealersign.webp" alt="A car for sale on a DealerSign screen"></a>
+      <h3><a href="https://crestrondude.github.io/portfolio/work/dealersign/">DealerSign</a></h3>
+      Signage that updates itself, on the TVs a business already owns. Live, for 16 kinds of business.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://crestrondude.github.io/portfolio/work/premium-nova-player/"><img src="assets/cards/premium-nova-player.webp" alt="The home screen of PREMIUM NOVA PLAYER"></a>
+      <h3><a href="https://crestrondude.github.io/portfolio/work/premium-nova-player/">PREMIUM NOVA PLAYER</a></h3>
+      A TV player built for five kinds of device. On the Amazon Appstore.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://crestrondude.github.io/portfolio/work/ai-digital-humans/"><img src="assets/cards/ai-digital-humans.webp" alt="The review queue of AI Digital Humans"></a>
+      <h3><a href="https://crestrondude.github.io/portfolio/work/ai-digital-humans/">AI Digital Humans</a></h3>
+      Digital workers that use the software a team already has, and ask before anything risky. Live.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://crestrondude.github.io/portfolio/work/cahoni/"><img src="assets/cards/cahoni.webp" alt="A finished quote from Cahoni"></a>
+      <h3><a href="https://crestrondude.github.io/portfolio/work/cahoni/">Cahoni</a></h3>
+      Say the job out loud, get the quote. Live on the web, Windows and macOS.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://crestrondude.github.io/portfolio/work/in-car-home-alarm/"><img src="assets/cards/in-car-home-alarm.webp" alt="The in-car home alarm app on three phones"></a>
+      <h3><a href="https://crestrondude.github.io/portfolio/work/in-car-home-alarm/">In-car home alarm app</a></h3>
+      A home's alarm on the car screen, through CarPlay and Android Auto. In development.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://crestrondude.github.io/portfolio/work/smart-home-hub/"><img src="assets/cards/smart-home-hub.webp" alt="A room page of Smart Home Hub"></a>
+      <h3><a href="https://crestrondude.github.io/portfolio/work/smart-home-hub/">Smart Home Hub</a></h3>
+      The whole house on a Fire TV, with an Alexa skill on AWS. Working prototype.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://crestrondude.github.io/portfolio/work/live-media-server/"><img src="assets/cards/live-media-server.webp" alt="Signal checks in the live media server"></a>
+      <h3><a href="https://crestrondude.github.io/portfolio/work/live-media-server/">Live media server</a></h3>
+      A live video engine in Go that keeps one steady timeline. Internal project.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://crestrondude.github.io/portfolio/work/tandem/"><img src="assets/cards/tandem.webp" alt="A page design measured by Tandem"></a>
+      <h3><a href="https://crestrondude.github.io/portfolio/work/tandem/">Tandem</a></h3>
+      The AI agents I build with, and how they check each other. In daily use.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://crestrondude.github.io/portfolio/work/more/"><img src="assets/cards/more.webp" alt="One frame of the hall, half bare mesh and half finished"></a>
+      <h3><a href="https://crestrondude.github.io/portfolio/work/more/">Smaller pieces</a></h3>
+      App store rejection fixes, product films, event screens, client sites and this portfolio.
+    </td>
+  </tr>
+</table>
+
+## What I build with
+
+<picture>
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/patch-bay-narrow-dark.svg">
+  <source media="(max-width: 640px)" srcset="assets/patch-bay-narrow-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/patch-bay-wide-dark.svg">
+  <img src="assets/patch-bay-wide-light.svg" width="1280" alt="A patch bay with cables from nine areas, such as AI, web, TV apps and Windows, to the products each one went into. One area at a time lights up and lists its tools.">
+</picture>
+
+Every SDK in there went into something real. [The full list](https://crestrondude.github.io/portfolio/capabilities/) says what for, where, and how far it got.
+
+## If you write code too
+
+- **[One live frame, taken apart.](https://crestrondude.github.io/portfolio/this-site/)** The hall runs on a WebGL 2 engine of my own, in under 20 KB. Drag a line between the mesh, the light, the mirror image and the finished picture.
+- **[Bugs worth telling.](https://crestrondude.github.io/portfolio/bugs/)** What went wrong in each product, why, and what stops it coming back.
+- **[Answers without a server.](https://crestrondude.github.io/portfolio/lab/#ask)** A language model of 1.8 MB finds them in your browser, and only ever quotes.
+- **[A TV for your arrow keys](https://crestrondude.github.io/portfolio/lab/#tv) and [a log you can't fake.](https://crestrondude.github.io/portfolio/lab/#log)** The [code and the tests](https://github.com/CrestronDude/portfolio/tree/main/samples) are public.
+- **From your own terminal:**
+
+  ```sh
+  curl -L https://crestrondude.github.io/portfolio/hi
+  ```
+
+## Work with me
+
+I take on full-stack, AI and AV projects, for Canada and the United States. Write to [admin@intelligentai.services](mailto:admin@intelligentai.services), or [sketch your project](https://crestrondude.github.io/portfolio/start/) and send me the drawing.
+
+My product code is private, so the graph below shows only a little of the work. I'm happy to walk you through the rest on a call.

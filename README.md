@@ -14,10 +14,10 @@
 I started out programming Crestron rooms. Now I build whole products: the cloud behind them, the apps on the TV, phone, car and desktop, and the AI that does the work in between. The ones in the hall above are real, and you can walk up to each of them.
 
 <p>
-  <a href="https://crestrondude.github.io/portfolio/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-walk-dark.svg"><img src="assets/button-walk-light.svg" height="46" alt="Walk the hall"></picture></a>
-  <a href="https://crestrondude.github.io/portfolio/start/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-start-dark.svg"><img src="assets/button-start-light.svg" height="46" alt="Start a project"></picture></a>
-  <a href="https://crestrondude.github.io/portfolio/lab/#ask"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-ask-dark.svg"><img src="assets/button-ask-light.svg" height="46" alt="Ask it a question"></picture></a>
-  <a href="https://crestrondude.github.io/portfolio/cv/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-cv-dark.svg"><img src="assets/button-cv-light.svg" height="46" alt="One-page CV"></picture></a>
+  <a href="https://crestrondude.github.io/portfolio/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-walk-dark.svg"><img src="assets/button-walk-light.svg" height="40" alt="Walk the hall"></picture></a>
+  <a href="https://crestrondude.github.io/portfolio/start/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-start-dark.svg"><img src="assets/button-start-light.svg" height="40" alt="Start a project"></picture></a>
+  <a href="https://crestrondude.github.io/portfolio/lab/#ask"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-ask-dark.svg"><img src="assets/button-ask-light.svg" height="40" alt="Ask it a question"></picture></a>
+  <a href="https://crestrondude.github.io/portfolio/cv/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-cv-dark.svg"><img src="assets/button-cv-light.svg" height="40" alt="One-page CV"></picture></a>
 </p>
 
 ## Break something
@@ -123,4 +123,4 @@ Every SDK in there went into something real. [The full list](https://crestrondud
 
 I take on full-stack, AI and AV projects, for Canada and the United States. Write to [admin@intelligentai.services](mailto:admin@intelligentai.services), or [sketch your project](https://crestrondude.github.io/portfolio/start/) and send me the drawing.
 
-My product code is private, so the graph below shows only a little of the work. I'm happy to walk you through the rest on a call.
+My product code is private. I'm happy to walk you through it on a call.

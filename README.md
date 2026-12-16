@@ -11,12 +11,12 @@
 
 # I'm CrestronDude
 
-I started out programming Crestron rooms. Now I build whole products: the cloud behind them, the apps on the TV, phone, car and desktop, and the AI that does the work in between. The ones in the hall above are real, and you can walk up to each of them.
+Full-stack and AI developer in Ontario, Canada, **open for projects**. I started out programming Crestron rooms. Now I build whole products: TV and streaming apps for Roku, Vega OS and Fire TV, apps for phone, car and desktop, the cloud behind them, and the AI that does the work in between. The ones in the hall above are real, and you can walk up to each of them.
 
 <p>
   <a href="https://crestrondude.github.io/portfolio/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-walk-dark.svg"><img src="assets/button-walk-light.svg" height="40" alt="Walk the hall"></picture></a>
   <a href="https://crestrondude.github.io/portfolio/start/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-start-dark.svg"><img src="assets/button-start-light.svg" height="40" alt="Start a project"></picture></a>
-  <a href="https://crestrondude.github.io/portfolio/lab/#ask"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-ask-dark.svg"><img src="assets/button-ask-light.svg" height="40" alt="Ask it a question"></picture></a>
+  <a href="https://crestrondude.github.io/portfolio/film/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-film-dark.svg"><img src="assets/button-film-light.svg" height="40" alt="Watch the film"></picture></a>
   <a href="https://crestrondude.github.io/portfolio/cv/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-cv-dark.svg"><img src="assets/button-cv-light.svg" height="40" alt="One-page CV"></picture></a>
 </p>
 
@@ -109,6 +109,7 @@ Every SDK in there went into something real. [The full list](https://crestrondud
 
 ## If you write code too
 
+- **[The wiring, the decisions and the tests.](https://crestrondude.github.io/portfolio/developers/)** Nine signal-flow drawings and eight choices I would defend in a review.
 - **[One live frame, taken apart.](https://crestrondude.github.io/portfolio/this-site/)** The hall runs on a WebGL 2 engine of my own, in under 20 KB. Drag a line between the mesh, the light, the mirror image and the finished picture.
 - **[Bugs worth telling.](https://crestrondude.github.io/portfolio/bugs/)** What went wrong in each product, why, and what stops it coming back.
 - **[Answers without a server.](https://crestrondude.github.io/portfolio/lab/#ask)** A language model of 1.8 MB finds them in your browser, and only ever quotes.
@@ -121,6 +122,15 @@ Every SDK in there went into something real. [The full list](https://crestrondud
 
 ## Work with me
 
-I take on full-stack, AI and AV projects, for Canada and the United States. Write to [admin@intelligentai.services](mailto:admin@intelligentai.services), or [sketch your project](https://crestrondude.github.io/portfolio/start/) and send me the drawing.
+| I build | For example |
+|---|---|
+| [TV and streaming apps](https://crestrondude.github.io/portfolio/services/tv-apps/) | Roku, Vega OS, Fire OS, Android TV, Google TV |
+| [AI agents and assistants](https://crestrondude.github.io/portfolio/services/ai-agents/) | Agents that use a browser, ask before anything risky, and leave a record |
+| [Web apps and SaaS](https://crestrondude.github.io/portfolio/services/web-and-saas/) | Next.js, NestJS, PostgreSQL, Stripe |
+| [AV control and meeting rooms](https://crestrondude.github.io/portfolio/services/av-and-meeting-rooms/) | Crestron, Q-SYS, AMX, RTI, Teams Rooms, Microsoft 365 |
+| [Phone, car and desktop apps](https://crestrondude.github.io/portfolio/services/phone-car-desktop/) | iPhone, Android, CarPlay, Android Auto, Windows, macOS |
+| [Live video and signage](https://crestrondude.github.io/portfolio/services/live-video-and-signage/) | Streaming engines in Go, signs on the TVs you own |
+
+I work for Canada and the United States. Write to [admin@intelligentai.services](mailto:admin@intelligentai.services), or [sketch your project](https://crestrondude.github.io/portfolio/start/) and send me the drawing. Investing in products? [Here is the state of each one](https://crestrondude.github.io/portfolio/investors/).
 
 My product code is private. I'm happy to walk you through it on a call.

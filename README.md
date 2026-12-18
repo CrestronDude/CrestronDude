@@ -88,7 +88,7 @@ Anyone can show software that works. Here you can break mine and watch it recove
     <td width="50%" valign="top">
       <a href="https://crestrondude.github.io/portfolio/work/premium-nova-player/"><img src="assets/cards/premium-nova-player.webp" alt="The home screen of PREMIUM NOVA PLAYER"></a>
       <h3><a href="https://crestrondude.github.io/portfolio/work/premium-nova-player/">PREMIUM NOVA PLAYER</a></h3>
-      A TV player for five kinds of device. On the Amazon Appstore for Vega OS and Fire OS.
+      A TV player for five kinds of device. On the Amazon Appstore for Vega OS and Fire OS, and its Windows app is ready for the Microsoft Store.
     </td>
     <td width="50%" valign="top">
       <a href="https://crestrondude.github.io/portfolio/work/ai-digital-humans/"><img src="assets/cards/ai-digital-humans.webp" alt="The review queue of AI Digital Humans"></a>

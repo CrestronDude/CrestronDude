@@ -11,7 +11,7 @@
 
 # I'm CrestronDude
 
-Full-stack and AI developer in Ontario, Canada, **open for projects**. I started out programming Crestron rooms. Now I build whole products: apps for [Amazon's new Vega OS](https://crestrondude.github.io/portfolio/vega-os/), Roku, phone, car and desktop, the cloud behind them, and the AI that does the work in between. I also put [today's AI models into products that exist already](https://crestrondude.github.io/portfolio/ai/), new or old. The ones in the hall above are real, and you can walk up to each of them.
+Full-stack and AI developer in Ontario, Canada, **open for projects**. I started out programming Crestron rooms. Now I build whole products: apps for [Amazon's new Vega OS](https://crestrondude.github.io/portfolio/vega-os/), Roku, phone, car and desktop, the cloud behind them, and the AI that does the work in between. I also put [today's AI models into products that exist already](https://crestrondude.github.io/portfolio/ai/), new or old. The ones in the hall above are real, and you can walk up to each of them. The newest is [HumanVault](https://humanvault.services): training data from people verified with World ID, in files anyone can check.
 
 <p>
   <a href="https://crestrondude.github.io/portfolio/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-walk-dark.svg"><img src="assets/button-walk-light.svg" height="40" alt="Walk the hall"></picture></a>
@@ -19,6 +19,25 @@ Full-stack and AI developer in Ontario, Canada, **open for projects**. I started
   <a href="https://crestrondude.github.io/portfolio/film/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-film-dark.svg"><img src="assets/button-film-light.svg" height="40" alt="Watch the film"></picture></a>
   <a href="https://crestrondude.github.io/portfolio/cv/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-cv-dark.svg"><img src="assets/button-cv-light.svg" height="40" alt="One-page CV"></picture></a>
 </p>
+
+## Training data from verified people
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://crestrondude.github.io/portfolio/work/humanvault/"><img src="assets/cards/humanvault-check.webp" alt="HumanVault's Verify page on a screen in the hall, failing a file in which one score was changed"></a>
+    </td>
+    <td width="50%" valign="top">
+      HumanVault is a marketplace for AI training data. Everyone who answers proved with World ID that they are a real person, and every file carries a signed record that anyone can check in a browser.
+      <ul>
+        <li><b>One account</b> for each real person, without HumanVault ever learning a name</li>
+        <li><b>1,079</b> automated tests passed on 22 December 2026</li>
+        <li><b>600,000</b> answers in the database during the load test, with 24 people working at once</li>
+      </ul>
+      <a href="https://crestrondude.github.io/portfolio/work/humanvault/">How it works, and what it took</a>
+    </td>
+  </tr>
+</table>
 
 ## Apps for Amazon's Vega OS
 
@@ -64,6 +83,7 @@ Anyone can show software that works. Here you can break mine and watch it recove
 
 | Try this | What you'll see |
 |---|---|
+| [Change one score in a signed file](https://crestrondude.github.io/portfolio/#break-humanvault) | The check fails at once, and anyone can run it |
 | [Unplug a camera](https://crestrondude.github.io/portfolio/#break-atlas) | The meeting room board catches it within 20 seconds |
 | [Crash a sign](https://crestrondude.github.io/portfolio/#break-dealersign) | It comes back by itself after 10 seconds |
 | [Cut a live stream](https://crestrondude.github.io/portfolio/#break-premium-nova-player) | The TV player holds the last frame and reconnects in 680 milliseconds |
@@ -72,6 +92,13 @@ Anyone can show software that works. Here you can break mine and watch it recove
 ## Work
 
 <table>
+  <tr>
+    <td colspan="2" valign="top">
+      <a href="https://crestrondude.github.io/portfolio/work/humanvault/"><img src="assets/cards/humanvault.webp" alt="The Verification tab of a HumanVault project on a screen in the hall"></a>
+      <h3><a href="https://crestrondude.github.io/portfolio/work/humanvault/">HumanVault</a></h3>
+      Training data made by people who proved they are human, each file signed. Live since December 2026.
+    </td>
+  </tr>
   <tr>
     <td width="50%" valign="top">
       <a href="https://crestrondude.github.io/portfolio/work/atlas/"><img src="assets/cards/atlas.webp" alt="The Atlas operations board on a screen in the hall"></a>
@@ -147,7 +174,7 @@ Every SDK in there went into something real. [The full list](https://crestrondud
 
 ## If you write code too
 
-- **[The wiring, the decisions and the tests.](https://crestrondude.github.io/portfolio/developers/)** Nine signal-flow drawings and eight choices I would defend in a review.
+- **[The wiring, the decisions and the tests.](https://crestrondude.github.io/portfolio/developers/)** Ten signal-flow drawings and eight choices I would defend in a review.
 - **[One live frame, taken apart.](https://crestrondude.github.io/portfolio/this-site/)** The hall runs on a WebGL 2 engine of my own, in under 20 KB. Drag a line between the mesh, the light, the mirror image and the finished picture.
 - **[Bugs worth telling.](https://crestrondude.github.io/portfolio/bugs/)** What went wrong in each product, why, and what stops it coming back.
 - **[Answers without a server.](https://crestrondude.github.io/portfolio/lab/#ask)** A language model of 1.8 MB finds them in your browser, and only ever quotes.
@@ -169,6 +196,7 @@ Every SDK in there went into something real. [The full list](https://crestrondud
 
 | I build | For example |
 |---|---|
+| [Products that need a real person behind every answer](https://crestrondude.github.io/portfolio/work/humanvault/) | World ID, one account for each person, and files anyone can check |
 | [Apps for Amazon's Vega OS](https://crestrondude.github.io/portfolio/vega-os/) | New apps, and moves from Android and Fire OS |
 | [AI in the product you already have](https://crestrondude.github.io/portfolio/ai/) | Claude, GPT, Grok or a model on your own machine, beside web apps and old systems |
 | [TV and streaming apps](https://crestrondude.github.io/portfolio/services/tv-apps/) | Roku, Fire OS, Android TV, Google TV |

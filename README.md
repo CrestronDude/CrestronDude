@@ -31,9 +31,9 @@ Full-stack and AI developer in Ontario, Canada, **open for projects**. I started
     <td width="50%" valign="top">
       I write down how these systems are built, and what broke on the way. The first build is a quote app that listens: say the job out loud, and it writes the priced quote.
       <ul>
-        <li><b>Stage 1 is free.</b> <a href="https://crestrondude.substack.com/p/speech-to-text-in-the-browser">Speech to text in the browser</a>, with no API key and no server. The <a href="https://github.com/CrestronDude/quote-app-that-listens">code is on GitHub</a></li>
+        <li><b>The first two stages are free</b>, with all of their <a href="https://github.com/CrestronDude/quote-app-that-listens">code on GitHub</a>. Start with <a href="https://crestrondude.substack.com/p/speech-to-text-in-the-browser">speech to text in the browser</a>, with no API key and no server</li>
         <li><b>10 stages</b>, one a week, from an empty folder to a live site that takes payments</li>
-        <li><b>7 stories</b> of what broke, each with a film: <a href="https://crestrondude.substack.com/p/change-one-score">one changed score</a>, <a href="https://crestrondude.substack.com/p/agents-dont-get-to-say-done">agents that say done</a>, <a href="https://crestrondude.substack.com/p/saved-but-never-sent">an alarm that was never sent</a></li>
+        <li><b>Free stories</b> of what broke, each with a film: <a href="https://crestrondude.substack.com/p/change-one-score">one changed score</a>, <a href="https://crestrondude.substack.com/p/agents-dont-get-to-say-done">agents that say done</a>, <a href="https://crestrondude.substack.com/p/saved-but-never-sent">an alarm that was never sent</a></li>
       </ul>
       <a href="https://crestrondude.github.io/portfolio/learn/">Everything there is to learn</a>, or <a href="https://crestrondude.substack.com/subscribe">get it by email</a>
     </td>
